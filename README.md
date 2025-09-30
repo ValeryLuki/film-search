@@ -15,4 +15,16 @@
 
 Доступ до даних на 2–3 рівнях вкладеності через Context
 
-d
+## Використані технології
+
+React 18+
+
+React Context
+
+CSS для анімацій фону
+
+OMDB API
+
+### Публікація
+
+- **Vercel:** [Перейти на сайт](https://film-search-kappa.vercel.app/)
