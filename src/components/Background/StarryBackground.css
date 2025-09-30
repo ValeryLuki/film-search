@@ -1,0 +1,58 @@
+.stars {
+  position: fixed;
+  top: 0; left: 0; right: 0; bottom: 0;
+  background: black;
+  overflow: hidden;
+  z-index: 0;
+}
+
+.twinkle {
+  width: 2px;
+  height: 2px;
+  background: white;
+  border-radius: 50%;
+  box-shadow: 
+    50px 80px white, 120px 200px white, 300px 400px white,
+    450px 150px white, 600px 300px white, 750px 500px white,
+    900px 100px white, 1050px 350px white, 1200px 450px white,
+    1350px 200px white;
+  position: absolute;
+  top: 0; left: 0;
+  animation: twinkle 2s infinite alternate;
+}
+
+
+.shooting-star {
+  position: absolute;
+  top: -10%; 
+  left: calc(10% + 80% * var(--i));
+  width: 2px;
+  height: 80px;
+  background: linear-gradient(-45deg, white, transparent); 
+  opacity: 0;
+  transform: rotate(45deg); 
+  animation: shooting 4s linear infinite;
+}
+
+
+.shooting-star:nth-child(1) { animation-delay: 0s; left: 90%; }
+.shooting-star:nth-child(2) { animation-delay: 1s; left: 80%; }
+.shooting-star:nth-child(3) { animation-delay: 2s; left: 70%; }
+.shooting-star:nth-child(4) { animation-delay: 3s; left: 60%; }
+.shooting-star:nth-child(5) { animation-delay: 4s; left: 50%; }
+.shooting-star:nth-child(6) { animation-delay: 0.5s; left: 40%; }
+.shooting-star:nth-child(7) { animation-delay: 1.5s; left: 30%; }
+.shooting-star:nth-child(8) { animation-delay: 2.5s; left: 20%; }
+.shooting-star:nth-child(9) { animation-delay: 3.5s; left: 10%; }
+.shooting-star:nth-child(10){ animation-delay: 4.5s; left: 5%; }
+
+@keyframes shooting {
+  0% { transform: translate(0,0) rotate(45deg); opacity: 1; }
+  100% { transform: translate(-500px, 500px) rotate(45deg); opacity: 0; } /* падіння вліво вниз */
+}
+
+
+@keyframes twinkle {
+  from { opacity: 0.3; }
+  to { opacity: 1; }
+}
